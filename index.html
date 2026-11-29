@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mahdi Ghadamgahi — ML &amp; Generative AI Engineer</title>
-  <meta name="description" content="Machine Learning Engineer with 6+ years experience in computer vision, anomaly detection, and generative AI. Building creative production pipelines with generative video and image models. MSc from Politecnico di Milano." />
-  <meta property="og:title" content="Mahdi Ghadamgahi — ML &amp; Generative AI Engineer" />
-  <meta property="og:description" content="Machine Learning Engineer — computer vision, anomaly detection, and generative AI creative production pipelines." />
+  <title>Mahdi Ghadamgahi — Machine Learning Engineer</title>
+  <meta name="description" content="Machine Learning Engineer with 6+ years of experience in computer vision, anomaly detection and deploying ML models to production and edge hardware. MSc from Politecnico di Milano." />
+  <meta property="og:title" content="Mahdi Ghadamgahi — Machine Learning Engineer" />
+  <meta property="og:description" content="Machine Learning Engineer — computer vision, anomaly detection, synthetic data and edge deployment." />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Mahdi Ghadamgahi — ML &amp; Generative AI Engineer" />
-  <meta name="twitter:description" content="Machine Learning Engineer — computer vision, anomaly detection, generative AI production pipelines." />
+  <meta name="twitter:title" content="Mahdi Ghadamgahi — Machine Learning Engineer" />
+  <meta name="twitter:description" content="Machine Learning Engineer — computer vision, anomaly detection, synthetic data and edge deployment." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236366f1'/><text y='.9em' font-size='60' x='50%' dominant-baseline='auto' text-anchor='middle' font-family='system-ui' fill='white'>MG</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -571,11 +571,11 @@
 <!-- HERO -->
 <section id="hero">
   <div class="container">
-    <div class="hero-eyebrow">🤖 ML &amp; Generative AI Engineer</div>
+    <div class="hero-eyebrow">🤖 Machine Learning Engineer</div>
     <h1>Designing <span>AI systems</span> that work in the real world.</h1>
     <p class="hero-sub">
       MSc in Computer Science from Politecnico di Milano. 6+ years building production-grade ML pipelines —
-      from computer vision and anomaly detection to generative AI systems for creative production.
+      from computer vision and anomaly detection to synthetic data and deployment on edge hardware.
       I build pipelines rather than operate tools.
     </p>
     <div class="hero-cta">
@@ -701,20 +701,21 @@
             <div class="exp-company">SCM Group</div>
           </div>
           <div class="exp-meta">
-            <span class="exp-date">📅 2025 – 2026</span>
+            <span class="exp-date">📅 Mar 2025 – Mar 2026</span>
             <span class="exp-loc">📍 Rimini, Italy</span>
           </div>
         </div>
         <ul class="exp-bullets">
-          <li>Developed an end-to-end synthetic data generation pipeline for automated defect detection in woodworking manufacturing, addressing critical data scarcity challenges in industrial computer vision.</li>
-          <li>Implemented and benchmarked advanced deep learning approaches including GANs, CycleGANs, Stable Diffusion, and PatchCore for anomaly detection and localization; achieved 99.7% classification accuracy using ResNet18 with transfer learning on limited industrial datasets.</li>
-          <li>Designed a robust anomaly detection system using PatchCore that maintained 98.8%+ AUROC with 20% ambiguous training data, enabling automated quality control for SCM's sizing process and reducing manual inspection costs.</li>
+          <li>Built a synthetic defect data pipeline (WGAN-GP and class-conditional DDPM diffusion) for woodworking quality inspection; a ResNet-18 trained only on synthetic defects reached 87.8% accuracy on real test images.</li>
+          <li>Delivered a PatchCore anomaly detection system that kept ≥ 0.988 AUROC with up to 20% defective or ambiguous training images, automating quality control on the sizing line.</li>
+          <li>Developed reconstruction-based defect detection on line-scan images (convolutional auto-encoder, 97.2% test accuracy), quantised models to INT8 (TFLite, ONNX) and deployed a quantised ResNet-18 on Hailo-8 edge hardware.</li>
         </ul>
         <div class="exp-tags">
           <span class="tag">PatchCore</span>
           <span class="tag">GANs</span>
-          <span class="tag">Stable Diffusion</span>
-          <span class="tag">ResNet18</span>
+          <span class="tag">Diffusion (DDPM)</span>
+          <span class="tag">ResNet-18</span>
+          <span class="tag">Hailo-8</span>
           <span class="tag">Anomaly Detection</span>
           <span class="tag teal">PyTorch</span>
           <span class="tag teal">Computer Vision</span>
@@ -732,7 +733,7 @@
           </div>
         </div>
         <ul class="exp-bullets">
-          <li>Developed and trained fully connected neural networks to predict electricity distribution reliability indices across 11 feeders — achieving MSE of 0.0656 for failure rate prediction, representing a significant reduction in customer interruption costs.</li>
+          <li>Trained fully connected neural networks to predict electricity distribution reliability indices across 11 feeders (MSE 0.0656 for failure rate), lowering projected customer interruption costs.</li>
           <li>Designed and implemented data preprocessing and fusion pipelines for heterogeneous IoT sensor streams, improving data quality and reliability for model training across a city-scale smart infrastructure programme.</li>
           <li>Published 2 conference papers on AI-driven infrastructure maintenance (IEEE SGC2022, ICISE2022).</li>
         </ul>
@@ -748,7 +749,7 @@
       <div class="exp-card">
         <div class="exp-header">
           <div>
-            <div class="exp-title">Machine Vision &amp; Quality Control Engineer</div>
+            <div class="exp-title">Machine Vision Engineer</div>
             <div class="exp-company">IPCO – Irankhodro Powertrain Co.</div>
           </div>
           <div class="exp-meta">
@@ -758,7 +759,7 @@
         <ul class="exp-bullets">
           <li>Built and deployed computer vision models for real-time defect detection on factory conveyor belts, achieving 99% classification accuracy end-to-end from training to production inference.</li>
           <li>Applied explainability techniques (Grad-CAM) to make model decisions transparent to non-technical domain experts.</li>
-          <li>Integrated real-time inference pipeline into production workflow, reducing manual inspection overhead by ~40% and improving throughput on the manufacturing line.</li>
+          <li>Integrated the real-time inference pipeline into the production workflow, cutting manual inspection effort by about 40%.</li>
         </ul>
         <div class="exp-tags">
           <span class="tag">Computer Vision</span>
@@ -857,7 +858,6 @@
         <div class="skill-group-title">⚙️ MLOps &amp; Deployment</div>
         <div class="skill-badges">
           <span class="badge">Docker</span>
-          <span class="badge">Kubernetes</span>
           <span class="badge">CI/CD</span>
           <span class="badge">Git</span>
           <span class="badge">MLOps</span>
@@ -872,7 +872,6 @@
           <span class="badge">Azure</span>
           <span class="badge">GCP</span>
           <span class="badge">REST APIs</span>
-          <span class="badge">FastAPI</span>
         </div>
       </div>
 
@@ -900,12 +899,12 @@
       <div class="edu-card">
         <div class="edu-icon">🎓</div>
         <div>
-          <div class="edu-degree">MSc in Computer Science</div>
+          <div class="edu-degree">MSc in Computer Science and Engineering</div>
           <div class="edu-school">Politecnico di Milano</div>
-          <div class="edu-details">2023 – 2025 &nbsp;·&nbsp; Milan, Italy</div>
+          <div class="edu-details">2023 – 2026 &nbsp;·&nbsp; Milan, Italy</div>
           <div class="edu-thesis">
-            Thesis: Anomaly detection in industrial visual inspection using CNNs, CycleGAN, and PatchCore —
-            supervised deep learning on manufacturing defect datasets.
+            Thesis: Anomaly detection in industrial visual inspection using CNNs, CycleGAN, and PatchCore
+            on manufacturing defect datasets.
           </div>
         </div>
       </div>
@@ -915,7 +914,7 @@
         <div>
           <div class="edu-degree">BSc in Computer Engineering</div>
           <div class="edu-school">Kharazmi University</div>
-          <div class="edu-details">2017 – 2021 &nbsp;·&nbsp; GPA: 4.0</div>
+          <div class="edu-details">2017 – 2021</div>
           <div class="edu-thesis">
             Coursework in algorithms, data structures, machine learning, and software engineering.
           </div>
@@ -956,8 +955,7 @@
   <div class="container">
     <h2 class="section-title">Get in Touch</h2>
     <p class="contact-sub">
-      Open to new opportunities in machine learning, computer vision, and generative AI —
-      particularly roles building creative automation and production systems.
+      Open to new opportunities in machine learning, data science, computer vision and LLM applications.
       Feel free to reach out via email or LinkedIn, or browse my ML projects on GitHub.
     </p>
     <div class="contact-links">
@@ -975,7 +973,7 @@
 </section>
 
 <footer>
-  <p>Mahdi Ghadamgahi &nbsp;·&nbsp; Italy &nbsp;·&nbsp; ML &amp; Generative AI Engineer</p>
+  <p>Mahdi Ghadamgahi &nbsp;·&nbsp; Italy &nbsp;·&nbsp; Machine Learning Engineer</p>
 </footer>
 
 <script>
