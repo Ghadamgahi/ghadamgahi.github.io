@@ -614,12 +614,7 @@
         <p>
           My work spans the full ML lifecycle — data engineering, model development, explainability, and
           production deployment on cloud infrastructure. I specialize in computer vision, anomaly detection,
-          and GenAI/LLM applications for industrial settings.
-        </p>
-        <p>
-          Most recently I've been applying that same systems thinking to generative AI — building a complete
-          creative production pipeline around current generative video, image and audio models, and running it
-          as a live public property rather than a demo.
+          synthetic data with generative models, and LLM applications.
         </p>
         <p>
           I bridge the gap between cutting-edge research and real-world engineering, communicating complex
@@ -638,9 +633,9 @@
           <p>Real-time defect detection and quality control systems deployed in manufacturing environments.</p>
         </div>
         <div class="highlight-card">
-          <div class="hl-icon">🎬</div>
-          <h4>Generative AI Production</h4>
-          <p>Character-consistent video and image pipelines, reusable prompt systems, and creative measured against live audience data.</p>
+          <div class="hl-icon">⚡</div>
+          <h4>Edge Deployment</h4>
+          <p>Models quantised to INT8 and deployed on edge hardware such as Hailo-8, next to the camera on the line.</p>
         </div>
       </div>
     </div>
@@ -652,39 +647,55 @@
 <section id="projects">
   <div class="container">
     <h2 class="section-title">Projects</h2>
-    <a class="proj-card" href="laverna.html">
+    <a class="proj-card" href="https://github.com/Ghadamgahi/ml-portfolio/tree/main/computer-vision/industrial-anomaly-detection" target="_blank" rel="noopener" style="margin-bottom:20px">
       <div class="proj-head">
         <div>
-          <div class="proj-title">Generative AI Video Production Pipeline</div>
-          <div class="proj-company">LAVERNA — AI-generated music group</div>
-        </div>
-        <div class="exp-meta">
-          <span class="exp-date">📅 2026 – present</span>
-          <span class="exp-loc">🎬 Independent</span>
+          <div class="proj-title">Industrial Anomaly Detection</div>
+          <div class="proj-company">0.980 image AUROC on MVTec AD · ≥ 0.988 AUROC with contaminated training data</div>
         </div>
       </div>
-      <p class="proj-desc">
-        A serialised AI-generated media property built and run solo — four consistent virtual characters,
-        three music videos, a narrative short film and a daily publishing cadence. Built as a working answer to a
-        harder question than one-off image generation: what does it take to run generative AI as a production
-        pipeline rather than a toy?
-      </p>
-      <div class="proj-stats">
-        <div class="proj-stat"><span class="ps-num">4</span><span class="ps-lbl">consistent characters</span></div>
-        <div class="proj-stat"><span class="ps-num">3</span><span class="ps-lbl">music videos + short film</span></div>
-        <div class="proj-stat"><span class="ps-num">Daily</span><span class="ps-lbl">short-form publishing cadence</span></div>
-      </div>
+      <p class="proj-desc">Unsupervised defect detection with LGFDR (dual local/global feature reconstruction, Swin-B) and a PatchCore baseline, including a study of how defective images in the "good" training set affect accuracy.</p>
       <div class="exp-tags">
-        <span class="tag">Character Consistency</span>
-        <span class="tag">Prompt System Design</span>
-        <span class="tag">Generative Video</span>
-        <span class="tag">Creative Measurement</span>
-        <span class="tag teal">Seedance</span>
-        <span class="tag teal">Seedream</span>
-        <span class="tag teal">Premiere Pro</span>
+        <span class="tag">PyTorch</span>
+        <span class="tag">Swin Transformer</span>
+        <span class="tag">PatchCore</span>
+        <span class="tag">FAISS</span>
       </div>
-      <div class="proj-cta">Read the case study →</div>
+      <div class="proj-cta">View on GitHub →</div>
     </a>
+    <a class="proj-card" href="https://github.com/Ghadamgahi/ml-portfolio/tree/main/computer-vision/synthetic-defect-data" target="_blank" rel="noopener" style="margin-bottom:20px">
+      <div class="proj-head">
+        <div>
+          <div class="proj-title">Synthetic Defect Data</div>
+          <div class="proj-company">87.8% accuracy on real defects from synthetic-only training</div>
+        </div>
+      </div>
+      <p class="proj-desc">WGAN-GP and class-conditional DDPM generate defect images when real ones are scarce; a ResNet-18 trained only on them is tested on real images.</p>
+      <div class="exp-tags">
+        <span class="tag">GANs</span>
+        <span class="tag">Diffusion (DDPM)</span>
+        <span class="tag">Hugging Face Diffusers</span>
+        <span class="tag">Transfer Learning</span>
+      </div>
+      <div class="proj-cta">View on GitHub →</div>
+    </a>
+    <a class="proj-card" href="https://github.com/Ghadamgahi/ml-portfolio/tree/main/computer-vision/edge-autoencoder-defect-detection" target="_blank" rel="noopener" style="margin-bottom:20px">
+      <div class="proj-head">
+        <div>
+          <div class="proj-title">Edge Defect Detection</div>
+          <div class="proj-company">97.2% test accuracy · INT8 TFLite export</div>
+        </div>
+      </div>
+      <p class="proj-desc">Convolutional auto-encoders that flag defects on line-scan images by reconstruction error, with a compact variant quantised to INT8 for an embedded device.</p>
+      <div class="exp-tags">
+        <span class="tag">PyTorch</span>
+        <span class="tag">TFLite</span>
+        <span class="tag">ONNX</span>
+        <span class="tag">Quantisation</span>
+      </div>
+      <div class="proj-cta">View on GitHub →</div>
+    </a>
+    <p style="margin-top:8px"><a href="https://github.com/Ghadamgahi/ml-portfolio" target="_blank" rel="noopener">All ten projects in the ML portfolio on GitHub →</a></p>
   </div>
 </section>
 
@@ -804,19 +815,6 @@
   <div class="container">
     <h2 class="section-title">Skills</h2>
     <div class="skills-grid">
-
-      <div class="skill-group">
-        <div class="skill-group-title">🎬 Generative AI</div>
-        <div class="skill-badges">
-          <span class="badge">Seedance</span>
-          <span class="badge">Seedream</span>
-          <span class="badge">Higgsfield</span>
-          <span class="badge">Stable Diffusion</span>
-          <span class="badge">Prompt System Design</span>
-          <span class="badge">Character Consistency</span>
-          <span class="badge">Premiere Pro</span>
-        </div>
-      </div>
 
       <div class="skill-group">
         <div class="skill-group-title">🐍 Languages &amp; Core Libs</div>
